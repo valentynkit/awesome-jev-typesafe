@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-30",
+ "fetchedAt": "2026-12-02",
  "repos": {
   "typesafe-ai/typesafe-sdk-js": {
    "stars": 289,
@@ -44,28 +44,28 @@
    "readmeExcerpt": "System One Adapter\nA drop-in replacement for typesafesdk's systemone evaluation API, backed by LLM\nAPIs instead of TypeSafe.\nUseful for comparing TypeSafe against an LLM on\ncost/speed/intelligence.\nInstall\nThe provider SDKs are optional extras — install the one(s) you use:\nUsage\nUnlike TypeSafeClient, the client is configured with how the LLM should answer, and\neach call names a provider alongside the model:\nprovider and model may also be set on the constructor as defaults. provider\nis required unless model is a provider instance (e.g. a custom OpenAI-compatible\nendpoint or a Gemini client):\nUse clients as context managers (with / async with), or call close() /\nawait aclose() after all evaluations finish. The adapter closes providers it\ncreates; provider instances passed as model remain caller-owned.\nOpenAI's endpoint uses the Responses API, with strict JSON Schema for structured\noutput "
   },
   "typesafe-ai/skills": {
-   "stars": 2931,
-   "forks": 190,
+   "stars": 2934,
+   "forks": 192,
    "pushedAt": "2026-10-23T21:40:54Z",
    "createdAt": "2026-08-24T23:58:39Z",
    "language": null,
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/dab71de01b1611d0bb1ca41a890ec18ce250139b0ba014d97912ee9441d87725/typesafe-ai/skills",
+   "ogImage": "https://opengraph.githubassets.com/1db562ccf09a0ae4079f2dc0e91296ea7c1d3bfbfbfcc74e1fa65548ab18c02a/typesafe-ai/skills",
    "topics": [],
    "description": "Agent skills for building with TypeSafe's System One API",
    "homepage": "https://typesafe.ai",
    "readmeExcerpt": "TypeSafe Agent Skills\nAgent skills for building with TypeSafe: typed decisions and probabilities from System One models.\nYou can read SKILL.md on GitHub or fetch its raw Markdown.\nInstall\nClaude Code plugin\nRun in your terminal:\nOther agents via skills.sh\nSelect your agent when prompted. Installation is project-local by default; add -g to install globally.\nSee the installation guide for a prompt to copy to your agent, manual installation, and updates.\nUse\nAsk your agent, for example:\nUse TypeSafe to route incoming support tickets by department, with human review for uncertain decisions.\nIn Claude Code, you can explicitly invoke the plugin skill with /typesafe:typesafe-ai.\nSkill Purpose\n------\ntypesafe-ai Design TypeSafe integrations: state and questions, request composition, live probing, and pointers to current docs\nLicense\nMIT."
   },
   "vercel/eve": {
-   "stars": 6124,
-   "forks": 687,
-   "pushedAt": "2026-11-30T18:08:27Z",
+   "stars": 6179,
+   "forks": 697,
+   "pushedAt": "2026-12-02T00:53:58Z",
    "createdAt": "2026-06-16T10:51:20Z",
    "language": "TypeScript",
    "license": "Apache-2.0",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/16971134e6891827a767a2323bebb4f29e3b3e298d30414cc04a702d050c20cd/vercel/eve",
+   "ogImage": "https://opengraph.githubassets.com/57ec9268e5e11d1106eba59d9ca7ac8d26c5c1aa391e0d1e32302f3426c1522f/vercel/eve",
    "topics": [
     "agent",
     "framework",
@@ -96,14 +96,14 @@
    "readmeExcerpt": "packages/ai-cli/README.md"
   },
   "tamaratran/fast-jev-compaction": {
-   "stars": 8033,
-   "forks": 594,
+   "stars": 8036,
+   "forks": 595,
    "pushedAt": "2026-09-18T04:45:31Z",
    "createdAt": "2026-09-17T05:57:20Z",
    "language": "TypeScript",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/d193709ef47396f1bcb3aa523a100a81114bdf0200a70097db39344ff3a35ca9/tamaratran/fast-jev-compaction",
+   "ogImage": "https://opengraph.githubassets.com/23798d9092db414e5765b94a44b3f69d9e9239ec05f07a891b5daa9fd74c14ab/tamaratran/fast-jev-compaction",
    "topics": [],
    "description": "Claude Code plugin that replaces the compaction summary with Jev decisions: every tool call and result is scored in one fast request, stale ones are dropped or truncated, everything kept stays verbatim.",
    "homepage": null,
@@ -169,7 +169,7 @@
   "Dicklesworthstone/skillranker": {
    "stars": 150,
    "forks": 13,
-   "pushedAt": "2026-11-30T18:01:56Z",
+   "pushedAt": "2026-12-01T00:07:42Z",
    "createdAt": "2026-09-17T06:58:19Z",
    "language": "Rust",
    "license": "NOASSERTION",
@@ -279,7 +279,7 @@
   "notque/vexjoy-agent": {
    "stars": 452,
    "forks": 51,
-   "pushedAt": "2026-11-30T05:10:08Z",
+   "pushedAt": "2026-12-01T18:57:51Z",
    "createdAt": "2026-03-18T01:39:09Z",
    "language": "Python",
    "license": "MIT",
@@ -299,7 +299,7 @@
    ],
    "description": "VexJoy AI Agent with Jev Intelligent Routing - /do routes plain-English requests to the right specialist agent and gates the work with reviews, tests, and a learning loop.",
    "homepage": "https://vexjoy.com",
-   "readmeExcerpt": "VexJoy Agent\nDescribe the outcome you want. VexJoy Agent picks the right skills, runs the workflow, checks its own work, and blocks unsafe actions before they land.\nAI coding CLIs fail in three predictable ways when left on autopilot: they ignore passive skill catalogs, cut verification corners when they feel confident, and quietly rewrite what you asked for. VexJoy Agent fixes all three with a front-door router (/do), an optional intent-verification gate (/d), reusable domain skills, and hard safety hooks.\n43 skills, 26 pipelines, 47 hooks, 164 scripts. Works across Claude Code (/do), Antigravity CLI (/do), Codex ($do), Factory (/do), Reasonix (/do), and Hermes. Essays behind the toolkit live at vexjoy.com.\nQuick Start\nRequires Python 3.10+, git, and bash (Linux, macOS, or Git for Windows bash) plus network access for pip. npm is optional (used for /d's Vercel Jev transport; without it "
+   "readmeExcerpt": "VexJoy Agent\nDescribe the outcome you want. VexJoy Agent picks the right skills, runs the workflow, checks its own work, and blocks unsafe actions before they land.\nAI coding CLIs fail in three predictable ways when left on autopilot: they ignore passive skill catalogs, cut verification corners when they feel confident, and quietly rewrite what you asked for. VexJoy Agent fixes all three with a front-door router (/do), an optional intent-verification gate (/d), reusable domain skills, and hard safety hooks.\n43 skills, 26 pipelines, 48 hooks, 167 scripts. Works across Claude Code (/do), Antigravity CLI (/do), Codex ($do), Factory (/do), Reasonix (/do), and Hermes. Essays behind the toolkit live at vexjoy.com.\nQuick Start\nRequires Python 3.10+, git, and bash (Linux, macOS, or Git for Windows bash) plus network access for pip. npm is optional (used for /d's Vercel Jev transport; without it "
   },
   "IAmUnbounded/save-token-jev-clean": {
    "stars": 83,
@@ -316,14 +316,14 @@
    "readmeExcerpt": "save-token-jev\nPortable, Jev-guided context compaction for coding agents.\nInstead of asking another LLM to rewrite old context into a lossy summary, save-token-jev asks Jev which tool calls and results still matter. User and assistant text is kept verbatim. A tool call can be kept with its full result, kept with a bounded result, or removed together with its result.\nThe algorithm is implemented behind a normalized transcript model and host adapters so the same compaction policy works across multiple coding-agent runtimes.\nSupported hosts\nHost / format Integration Behavior\n--- --- ---\nCodex CLI/app Codex plugin hooks Scores before built-in compaction and restores retained verbatim context immediately afterward\nOpenCode V2 npm plugin Replaces the compaction summary through session.hook(\"compaction\")\nClaude Code function-hook plugin Directly replaces compaction with the retained message lis"
   },
   "tamaratran/jev-pruner": {
-   "stars": 170,
-   "forks": 13,
+   "stars": 171,
+   "forks": 14,
    "pushedAt": "2026-09-30T08:14:47Z",
    "createdAt": "2026-09-18T03:00:58Z",
    "language": "TypeScript",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/d62215c874ff149c2710a94f7c4f1275bddb577f5148d125b895af3b47703386/tamaratran/jev-pruner",
+   "ogImage": "https://opengraph.githubassets.com/24389d7e0733ee4328763656a3da2dbf8becf928b730e0059ef52286c8f34a02/tamaratran/jev-pruner",
    "topics": [],
    "description": "Claude Code plugin: trim long Bash output with TypeSafe Jev before the model sees it",
    "homepage": null,
@@ -401,13 +401,13 @@
   },
   "DevMortimer/pi-warden": {
    "stars": 200,
-   "forks": 33,
+   "forks": 32,
    "pushedAt": "2026-11-27T00:48:19Z",
    "createdAt": "2026-09-16T03:58:46Z",
    "language": "TypeScript",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/c89d0462d00bc61e479cc4d38661b814a3e510e7b56fc5ff35f1214b516c9073/DevMortimer/pi-warden",
+   "ogImage": "https://opengraph.githubassets.com/c33fc420e0c1dfc7bcaa004b04995387227a283d982473ae9ea2e04f9f23ac00/DevMortimer/pi-warden",
    "topics": [
     "guardrails",
     "pi-extension",
@@ -580,14 +580,14 @@
    "readmeExcerpt": "pi-heed\nYour agent understood your instruction. pi-heed makes sure it still remembers.\nRuntime constraints for the pi coding agent: every side-effecting tool call is checked against what you said, before it runs.\nYou say \"review only, don't touch anything\". Forty tool calls and one context compaction later, the agent reaches for write. pi-heed stops it, with your own words as the reason:\nAnd when you did change your mind (\"I've changed my mind for notes.txt only\"), it lets that one file through and keeps everything else locked.\nConversational policy, not a keyword list\nWhat you say over a session is a policy that changes: \"don't touch src — but src/auth is fine — except secrets.ts\", \"this once you can edit package.json\", \"this round you can install deps\", \"never mind, revoke that\". pi-heed keeps it as structured state:\nYou say What happens\n------\n\"不要改测试\" ADD DENY modify tests\n\"现在测试可以改了\" "
   },
   "DECRUX9812/typesafe-skill-router": {
-   "stars": 22,
+   "stars": 23,
    "forks": 8,
    "pushedAt": "2026-09-21T15:09:15Z",
    "createdAt": "2026-09-16T05:14:02Z",
    "language": "Python",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/f0a9643b12222f60748fa36ff03a11e1daccad5b20eb45405208d9a57ae9c3e3/DECRUX9812/typesafe-skill-router",
+   "ogImage": "https://opengraph.githubassets.com/8e71cffe5f0df3f9efdd60b23c7230b169dfe1805548eea3f46173050a32b3c9/DECRUX9812/typesafe-skill-router",
    "topics": [
     "ai-agents",
     "hermes-agent",
@@ -685,7 +685,7 @@
   "jkudish/jev-mcp": {
    "stars": 598,
    "forks": 70,
-   "pushedAt": "2026-11-28T15:09:49Z",
+   "pushedAt": "2026-12-01T15:20:02Z",
    "createdAt": "2026-09-17T02:25:38Z",
    "language": "JavaScript",
    "license": "MIT",
@@ -716,7 +716,7 @@
   "blakestone-x/jev-mcp": {
    "stars": 25,
    "forks": 3,
-   "pushedAt": "2026-11-28T05:06:54Z",
+   "pushedAt": "2026-12-01T03:57:32Z",
    "createdAt": "2026-09-16T17:24:16Z",
    "language": "Python",
    "license": "MIT",
@@ -833,7 +833,7 @@
    "readmeExcerpt": "jev-judgment\nEnglish 한국어\nAn Agent Skill that sends closed judgments to\nTypeSafe Jev and acts on the probabilities. The\nmain coding model keeps writing code. Jev answers yes/no, choice, and\nscore questions in ~250 ms so the agent guesses less and interrupts the\nuser only when a person must decide.\nThis repository is the skill only. Install it with the\nskills CLI; it does not depend on any particular\nagent harness.\nInstall\nThen set TYPESAFEAPIKEY in the environment or in /.env.\nMint a key at console.typesafe.ai.\nWithout a key the bundled script fails open and the agent continues as\nif the skill were not installed.\nRequires python3 3.9+ (standard library only) and network access to\napi.typesafe.ai.\nWhat it does\nCall Jev at three points:\n1. Before asking the user a closed question — if the conversation\nalready determines the answer, proceed and say so; otherwise ask.\n2. Before a command that"
   },
   "fabricioctelles/skills": {
-   "stars": 150,
+   "stars": 151,
    "forks": 12,
    "pushedAt": "2026-11-25T23:30:44Z",
    "createdAt": "2026-02-21T01:54:39Z",
@@ -883,21 +883,21 @@
    "readmeExcerpt": "Augustus\nFind, build, evaluate, and improve systems with decision models.\nAugustus equips agents to find useful placements, build decision-driven\nsystems, create evaluations, and hill-climb them against real outcomes.\nReach for it when a step could be code, an LLM call, a classifier or ranker,\nor a person; when a confidence score needs a threshold, abstention, or a human\nfallback; or when a prompt or program needs an eval before you optimize it.\nIt draws on decision theory, value of information, multi-criteria analysis,\nsignal detection, search/control, and formal-methods boundaries across\nsoftware, business, organizations, research, and everyday decisions.\nTypeSafe Jev (Choice, Score, Noul) is the\ndefault hosted exemplar. The skill also covers classical classifiers,\nencoders, open decision heads, constrained readouts, rankers, and vision\nscorers. Choose the family by the task, then test"
   },
   "browser-use/jev-ultrafast": {
-   "stars": 24805,
-   "forks": 1905,
+   "stars": 24822,
+   "forks": 1907,
    "pushedAt": "2026-11-30T08:38:53Z",
    "createdAt": "2026-09-16T21:30:12Z",
    "language": "Python",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/4f5168e5319c3dbea8543626b69e25a13b20dcd0ac97cd21e0cf91c2dbf5db56/browser-use/jev-ultrafast",
+   "ogImage": "https://opengraph.githubassets.com/77433f7b3585b8b5857d8c613ed02c50793905b886baefd1906bf74ad8dc0813/browser-use/jev-ultrafast",
    "topics": [],
    "description": "Fastest and cheapest web agent",
    "homepage": "https://browser-use.com",
    "readmeExcerpt": "[!NOTE]\nJev Ultrafast is now ultrafast mode in Browser Use. Same idea, built in: the agent acts on numbered page elements. Browser Use also handles long multi-step tasks.\nPython: pip install browser-use, then Agent(task, mode='ultrafast') (already the default on the bu-fast and bu-ultrafast models). Hosted: the bu-ultrafast model in Browser Use Cloud.\nThis repo stays up as the original Browser Use × TypeSafe experiment.\nJev Ultrafast ⚡\n[!IMPORTANT]\nBU Ultrafast, Browser Use Cloud's own hosted agent, is live on every plan. Set model: \"bu-ultrafast\" to use it.\nLearn more · Open Browser Use Cloud\nA browser agent with a dynamic, indexed action space.\nGive it one goal. TypeSafe's Jev picks an operation and an element. A small LLM writes text only when the operation is TYPETEXT.\nZürich → London on Google Flights in 7.1 seconds. One natural-language goal, actual text generation, and loading wai"
   },
   "awlevin/typesafe-computer-use": {
-   "stars": 1312,
+   "stars": 1316,
    "forks": 123,
    "pushedAt": "2026-09-29T23:33:46Z",
    "createdAt": "2026-09-16T17:48:45Z",
@@ -918,14 +918,14 @@
    "readmeExcerpt": "typesafe-computer-use (jev for short) drives a Mac toward a goal you type in plain English,\nfor about a fiftieth of a cent per step. It reads the screen deterministically, asks a small\nclassifier which action comes next, and only calls a writing model when a text field genuinely\nneeds free text or the classifier has stopped and the screen needs reading.\nOne idea runs through it: the classifier picks, code decides facts, and the writer only writes\nfree text. Anything a model would have to work out (a date, whether a field is focused, whether\na URL is clean) is computed in code and handed over as state. VISION.md says what\nit is for in a dozen lines.\nBeta. This is under heavy development. Expect rough edges, and expect settings and\nbehavior to change between 0.x releases.\nIt drives your real mouse and keyboard, so start with a dry run.\nWhy a classifier\nFrontier-model computer use is capabl"
   },
   "droidrun/mobile-jev": {
-   "stars": 477,
+   "stars": 479,
    "forks": 60,
    "pushedAt": "2026-09-17T12:55:20Z",
    "createdAt": "2026-09-17T10:41:01Z",
    "language": "JavaScript",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/41c8c8e428f1b65ee89ee64f37ca32f75073f249a5abcd9ee252c9834a70fef3/droidrun/mobile-jev",
+   "ogImage": "https://opengraph.githubassets.com/12e79711b44e6a4d0187afbe34e4a741d50501e1b781764802442b3aa222f7fd/droidrun/mobile-jev",
    "topics": [],
    "description": null,
    "homepage": null,
@@ -934,7 +934,7 @@
   "jkudish/jev-browser": {
    "stars": 378,
    "forks": 36,
-   "pushedAt": "2026-11-28T15:09:37Z",
+   "pushedAt": "2026-12-01T15:17:34Z",
    "createdAt": "2026-09-17T19:22:28Z",
    "language": "JavaScript",
    "license": "MIT",
@@ -982,7 +982,7 @@
   "tontoko/jev-browser": {
    "stars": 13,
    "forks": 2,
-   "pushedAt": "2026-11-13T05:10:09Z",
+   "pushedAt": "2026-12-02T00:52:52Z",
    "createdAt": "2026-09-17T09:14:40Z",
    "language": "JavaScript",
    "license": "Apache-2.0",
@@ -1091,42 +1091,42 @@
    "readmeExcerpt": "Jev AI Job Hunter\nDemo MVP: a coding-agent skill that hunts AI/software jobs on real company sites.\nChrome sees and acts. Jev decides. The host CLI runs one command. jjh drives Chrome over CDP and calls Jev (TypeSafe System One) to score every link and job. The host LLM never picks what to click.\nSkill: skills/jev-job-hunter.\nWatch the demo\nSetup\nVisible Chrome (not headless). Chrome DevTools MCP is optional; jjh run talks to Chrome over CDP directly.\nOne-command hunt\nAny company homepage works. --companies openai is only a shortcut. Add --mock with no API key, --max-pages N, --tab reuse. Tests: uv run pytest -q.\nSlow-motion (fixtures / narrated demos)\nIf CDP is down: evaluatescript (no filePath) then uv run jjh step --page - <<'EOF' ... EOF."
   },
   "TheoLeeCJ/SemIf": {
-   "stars": 4987,
+   "stars": 4992,
    "forks": 356,
    "pushedAt": "2026-09-23T18:48:22Z",
    "createdAt": "2026-09-16T03:51:21Z",
    "language": "Python",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/bc888a2fe843c4853efd8bfe92c11169837e5b78c23a3cbedb037bedabb8cf54/TheoLeeCJ/SemIf-OpenJev",
+   "ogImage": "https://opengraph.githubassets.com/a28e7949c244d3ec1b80161904c00180f37cccb4f57be056073696c2591381e1/TheoLeeCJ/SemIf-OpenJev",
    "topics": [],
    "description": "Semantic ifs from open models, on a 3090 at home. Independent; not affiliated with Jev or TypeSafe.",
    "homepage": "openjev.com",
    "readmeExcerpt": "SemIf (formerly OpenJev)\nSemantic ifs from open models, on a 3090 at home.\nIndependent project; not affiliated with Jev or TypeSafe.\nWow! No waitlist. Run it in your browser today.\nSame frozen 4B model · same state · same 21 questions · measured separately, aligned at t=0 in the replay\nIndependent research project. SemIf was formerly called OpenJev. It is not affiliated with or endorsed by TypeSafe. Jev, TypeSafe, and other names and marks are the property of their respective owners. No infringement is intended.\nMost agent decisions are small: route this, retry that, does the evidence support X? A chat model can answer them, but it spends time generating text that software immediately parses back into an if statement.\nJev is TypeSafe's closed service for runtime-defined semantic decisions. This project reproduces that interface pattern with open models; it does not reproduce Jev's undisc"
   },
   "vinnylarouge/jevlike": {
-   "stars": 1371,
+   "stars": 1372,
    "forks": 119,
    "pushedAt": "2026-09-16T18:12:53Z",
    "createdAt": "2026-09-16T10:26:01Z",
    "language": "Python",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/a8ec68a81ee9300d7b1c74f225a24a5f9ff0f88a4d892fc643c0fdb58dfdbfe7/vinnylarouge/jevlike",
+   "ogImage": "https://opengraph.githubassets.com/858e87b75cea2051cfcb7bfcca325d39691c8210a867f99ff59053739a0282de/vinnylarouge/jevlike",
    "topics": [],
    "description": null,
    "homepage": null,
    "readmeExcerpt": "Jevlike\nTrain a small model that chooses among a changing list of text options.\nA Jev-like model takes a piece of text and a list of N text options. It returns one probability for each option. It does this in one pass instead of writing an answer word by word. Jev is TypeSafe's commercial model for this kind of task. TypeSafe has not published its design. This repository is an independent starter model with the same input and output shape.\nDemo\nThe same option-attention head can score controller buttons from image patches. This ten-second film joins two selected five-second windows: live deadlycorridor combat on the seven Doom buttons, then a chess controller walking to and playing moves with five keys. The diagram shows the tensors used for each decision. The Doom window came from the supplied joint checkpoint, which averaged 0.60 kills and -97.50 reward across its ten recorded episodes"
   },
   "TianyuCodings/NanoJev": {
-   "stars": 2607,
-   "forks": 262,
+   "stars": 2606,
+   "forks": 263,
    "pushedAt": "2026-10-16T01:00:52Z",
    "createdAt": "2026-09-17T16:08:30Z",
    "language": "Python",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/e38a7dbc8e7af79110c9390996fbae2c8a37476bce1f0a6f5816407576c71323/TianyuCodings/NanoJev",
+   "ogImage": "https://opengraph.githubassets.com/542436b1b61ee5005b40c951f12a581a20f8cd028438061b64b1b7d304125ef0/TianyuCodings/NanoJev",
    "topics": [],
    "description": "A nano replica of Jev: parallel decisions, dynamic candidates, and an end-to-end training pipeline.",
    "homepage": null,
@@ -1152,14 +1152,14 @@
    "readmeExcerpt": "openjev-sglang\n[!NOTE]\nThis was an early experiment to reproduce Jev after it came out. SGLang is now shipping with a native decisions endpoint implemented in the same way - please use the new API instead. https://docs.sglang.io/docs/supported-models/decisionmodels#decision-models\nA server implementing the TypeSafe/Jev HTTP API\nwith Qwen3.6-35B-A3B on SGLang.\nEach container one B200 with SGLang 0.5.19's Rust frontend,\nradix caching, and breakable prefill CUDA graphs. A separate Python API process\nuses FastAPI, uvloop, the Rust-backed HF tokenizer, and pooled asynchronous HTTP\nconnections to SGLang on localhost. CUDA dependencies stay in SGLang's container;\nuv sync on your laptop installs only the API, deployment tools, and tests.\nRun on Modal\nThe deployment prints a https://...us-west.modal.direct URL. It uses a\nModal Server, unauthenticated=True,\nroutingregion=\"us-west\", and computeregi"
   },
   "hr98w/jev-visual": {
-   "stars": 336,
+   "stars": 337,
    "forks": 29,
    "pushedAt": "2026-09-21T11:43:54Z",
    "createdAt": "2026-09-17T17:45:56Z",
    "language": "Python",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/0a33563f813fad6e95eca2f4ad44f94e66c08341aa5b774eb86c453ac91075cf/hr98w/jev-visual",
+   "ogImage": "https://opengraph.githubassets.com/9b5793307ea87aae38a755285bfe89470a57b104dd1d00fcc0467a6a990f9da1/hr98w/jev-visual",
    "topics": [],
    "description": "An educational Jev-like visual inference experiment on Apple Silicon: shared context, direct candidate scoring, and local visual demos.",
    "homepage": null,
@@ -1187,7 +1187,7 @@
    "language": "Python",
    "license": "Apache-2.0",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/c6edae5ec0c86249f6dd67390636d6aebf0110781aea38a354de48f070953598/Mapika/decider",
+   "ogImage": "https://opengraph.githubassets.com/0ef84751fefcd20a7e86f880407fc8a5e472cd9a1642d1bc6a2e62bdf2c0aa69/Mapika/decider",
    "topics": [],
    "description": "A family of System One-style models fine-tuned from Qwen3.5, designed for one-pass typed decisions with calibrated probabilities.",
    "homepage": null,
@@ -1442,14 +1442,14 @@
    "readmeExcerpt": "Open Jev\nAn experimental inference harness for typed JSON decisions with DiffusionGemma. Denoise freely, then choose the most likely allowed tokens from the final logits. No training or fine-tuning.\nThe goal is to explore how close an open diffusion model can get to TypeSafe AI's Jev on structured judgments. This is an independent experiment, not a reproduction of Jev's architecture, training, calibrated probabilities, or published workflow scores.\nResults at a glance\nMeasured September 16, 2026 on one H100 80GB, BF16, using google/diffusiongemma-26B-A4B-it. Every results below use one denoising step; public-eval comparisons label each step budget.\nEvery's TypeSafe lab\nTask Data Result\n--- --- ---\nCode retrieval 8 documents × 6 questions 48/48 relevance labels; 6/6 top-1 retrieval\nCustomer voice 24 messages × 6 questions 138/144 (95.8%) agreement with saved TypeSafe decisions\nCustomer vo"
   },
   "jaredpalmer/kev": {
-   "stars": 10175,
-   "forks": 699,
+   "stars": 10189,
+   "forks": 702,
    "pushedAt": "2026-11-25T12:29:37Z",
    "createdAt": "2026-09-17T20:49:39Z",
    "language": "Python",
    "license": "Apache-2.0",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/a00fa84f4512f85500bdf64357ab7dc15ed8490bd3e7701cde4d7e22a3edc7cf/jaredpalmer/kev",
+   "ogImage": "https://opengraph.githubassets.com/1dfc22108acae8a289abf41fbc3f9372ff8941603f3144b900b39a76156096d5/jaredpalmer/kev",
    "topics": [
     "decision-model",
     "jev",
@@ -1474,14 +1474,14 @@
    "readmeExcerpt": "Simple Jev Project\nUse compatible open models from huggingface, for structured classification and scoring, without training a separate classifier head.\nExplore the demos, playground, and documentation at simple-jev.featherless.ai.\nSend shared context and a set of questions. Simple Jev reads the model's next-token logits for each question and builds a JSON response containing choices, rubric scores, or truth/support judgments. The model does not generate a JSON completion: the server constructs the response from the scores.\nThe current implementation runs locally with Hugging Face Transformers and PyTorch. Shared request validation, versioned prompt instructions, and response scoring live in the plain Python common/ folder so other inference implementations can use the same rules.\nTry it today\nTry the public demo API with no login, API key, or authentication required. The demo has a 2k-to"
   },
   "razorback16/openjev": {
-   "stars": 807,
+   "stars": 809,
    "forks": 74,
-   "pushedAt": "2026-10-13T03:40:12Z",
+   "pushedAt": "2026-12-01T04:23:41Z",
    "createdAt": "2026-09-18T09:15:33Z",
    "language": "Python",
    "license": "Apache-2.0",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/a1dffef184fa297b0d274b7055c14728025a75b4b29260a3fb64332fce7b9154/razorback16/openjev",
+   "ogImage": "https://opengraph.githubassets.com/b35e306338eba233888f9aac8d2da09a662d078eeea8f1e53d6d526ff59d8e1e/razorback16/openjev",
    "topics": [],
    "description": "Open, Jev-compatible System One decision server on DiffusionGemma",
    "homepage": "https://codiv.ai",
@@ -1490,7 +1490,7 @@
   "daseinlabs/open-jev": {
    "stars": 138,
    "forks": 27,
-   "pushedAt": "2026-11-23T18:10:39Z",
+   "pushedAt": "2026-12-02T00:26:50Z",
    "createdAt": "2026-09-17T06:22:35Z",
    "language": "Python",
    "license": "MIT",
@@ -1502,14 +1502,14 @@
    "readmeExcerpt": "openjev\nOne-pass option scoring with a local Gemma 3 4B: MLX on Apple silicon, or PyTorch on Windows and Linux (CPU or GPU).\nDesign notes: docs/design/one-pass-option-scoring.md;\nper-task training: docs/design/per-task-finetuning-with-gemma.md.\nGiven a context and a list of pre-written options, the model prefills the\ncontext once, expands that KV cache across the option batch, and scores every\noption in a single padded forward pass. No decoding. The score is the\nlog-probability of the option tokens given the context; a softmax over the\noption scores gives a probability per option, like jevlike-predict.\nTrain a decision model on your own data\nopenjev.tod fine-tunes task-oriented decision models on your data. A decision model picks\none option from a list your code supplies (which tool, which order, which team), reports a\ncalibrated confidence, and defers to a bigger model when unsure. Thre"
   },
   "logan-markewich/jeff": {
-   "stars": 321,
+   "stars": 322,
    "forks": 26,
    "pushedAt": "2026-09-20T00:59:58Z",
    "createdAt": "2026-09-19T02:17:25Z",
    "language": "Python",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/452239cc1df64ee3b0d1e49cee12d16c1dc08d92decb85a1dd1f32b6a765d209/logan-markewich/jeff",
+   "ogImage": "https://opengraph.githubassets.com/22d2605cd6cca0063617aa5b17e26bdafffeb32187d88182992c29e4797e6c11/logan-markewich/jeff",
    "topics": [
     "classification",
     "encoder",
@@ -1567,14 +1567,14 @@
    "readmeExcerpt": "Jev Review\nContinuous software-quality review for AI coding agents, powered by Jev.\nQuick start · Client setup · Quality dimensions · Security\nJev Review runs as a local MCP server and gives Claude Code, Codex, Cursor, and OpenCode structured quality scores while they work. Your coding agent remains responsible for diagnosing weaknesses and changing the code; Jev supplies a fast scalar signal across correctness, complexity, changeability, modularity, tests, security, and other independent quality dimensions.\n[!IMPORTANT]\nYour API key stays on your machine. Jev Review has no hosted backend, database, telemetry service, or author-operated proxy. The only remote request is sent directly to the configured Jev API.\nDemo\nhttps://github.com/user-attachments/assets/0ff9f873-0652-4826-af3d-6bb4f42c70b1\nAt a glance\n--- ---\nPurpose Continuous, structured software-quality evaluation\nSupported client"
   },
   "thruwire/foreman": {
-   "stars": 842,
-   "forks": 69,
+   "stars": 846,
+   "forks": 71,
    "pushedAt": "2026-10-15T12:59:56Z",
    "createdAt": "2026-09-17T11:46:13Z",
    "language": "Python",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/2713dd109beae65dcecdf1a82f815f6467939f210e2b6c5ffa2a35245ba90178/thruwire/foreman",
+   "ogImage": "https://opengraph.githubassets.com/4ef125d7e9df909bac5991e2a354f6c703b6214d6f741a97390d271d0ec29495/thruwire/foreman",
    "topics": [
     "agent-supervision",
     "codex",
@@ -1591,7 +1591,7 @@
   "supercorp-ai/supercov": {
    "stars": 175,
    "forks": 8,
-   "pushedAt": "2026-11-30T17:58:24Z",
+   "pushedAt": "2026-12-01T10:24:20Z",
    "createdAt": "2026-08-23T16:12:35Z",
    "language": "Rust",
    "license": "MIT",
@@ -1717,9 +1717,9 @@
    "readmeExcerpt": "typeful-triage\nA multiplayer triage dashboard for public GitHub repositories. Issues and pull requests sync\ninto Postgres, Rocicorp Zero replicates them live to every\nbrowser, and a TypeSafe System One model answers a fixed set of\ntyped questions about each one: what kind of issue it is, how severe, how urgent, whether it\nduplicates another, and above all what a maintainer should do next. People confirm or\ncorrect those answers, claim issues, and mark them done; every correction is kept and shown\nto the model on later runs.\nNothing is written back to GitHub. The app is a shared view over a repository, not a bot.\nWhat you see\n- Work queue is the default view: a personal, combined issue and PR queue for the selected\nrepository. Urgent issues come first, then your claims and requested reviews, then suggested\nreviews and other maintainer work. Each item explains the next step. Handled and Sn"
   },
   "lakeday-org/perch": {
-   "stars": 307,
+   "stars": 306,
    "forks": 17,
-   "pushedAt": "2026-11-16T21:38:02Z",
+   "pushedAt": "2026-11-30T21:37:48Z",
    "createdAt": "2026-09-16T04:55:38Z",
    "language": "JavaScript",
    "license": "MIT",
@@ -1794,7 +1794,7 @@
   "iamvatsalpatel/tiershift": {
    "stars": 3,
    "forks": 1,
-   "pushedAt": "2026-11-23T18:29:58Z",
+   "pushedAt": "2026-11-30T19:31:02Z",
    "createdAt": "2026-09-17T20:26:56Z",
    "language": "TypeScript",
    "license": "MIT",
@@ -1893,35 +1893,35 @@
    "readmeExcerpt": "hono-jev-router\nRoute HTTP requests by meaning.\nhono-jev-router is an experimental router for Hono. Instead of a method and a path, you describe a request in plain words, and Jev by TypeSafe AI decides which description fits the incoming request.\n[!WARNING]\nThis is an experiment. Every semantically routed request calls a model, so it adds latency and cost, and the answer is a probability, not a guarantee.\nBefore you use it\n- Do not use it for authentication or authorization. The request is the input of the model, so whoever sends the request can try to steer the answer. 'suspicious automated traffic' is a heuristic, not a security boundary.\n- Requests are sent to a third party. The method, URL, headers and the first maxBodyLength bytes of a textual body go to Jev. The values of Authorization, Cookie, Proxy-Authorization, X-API-Key and X-Auth-Token are replaced with [redacted]. Change the"
   },
   "BillionsBobby/JevRouter": {
-   "stars": 474,
+   "stars": 475,
    "forks": 31,
    "pushedAt": "2026-11-29T09:52:50Z",
    "createdAt": "2026-09-18T09:17:30Z",
    "language": "TypeScript",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/2cbdd9ed8aaeed8d64986c02c5689a63068d5386a1414d785a4b7fcc3734781c/BillionsBobby/JevRouter",
+   "ogImage": "https://opengraph.githubassets.com/448371a282817365661dcc443a59b59fe5d257fe74fc774171d6b7992e341155/BillionsBobby/JevRouter",
    "topics": [],
    "description": "A lightweight Jev-powered router for models, tools, and subagents",
    "homepage": null,
    "readmeExcerpt": "JevRouter\nFaster agent decisions. Models, subagents, skills, MCP tools, CLIs and plugins become one candidate set — Jev answers one typed Choice question, JevRouter enforces availability, permissions, risk and confirmation around it.\nWebsite · Quickstart · Benchmark · Cookbook · Documentation · 中文\nWhy JevRouter\nAgents waste reasoning tokens on a question a fast decision model answers better: which capability should handle this next? JevRouter puts Jev — a System One model that turns structured state into typed decisions with probability distributions — in front of your tools, while your reasoning model stays the execution and fallback layer.\nThe key contract is simple: Jev owns the decision probabilities; JevRouter owns availability, permissions, risk and confirmation. Router fields live under router, while the original probabilities, confidence, and complete provider response remain int"
   },
   "vinilana/jev-gateway": {
-   "stars": 325,
+   "stars": 326,
    "forks": 46,
    "pushedAt": "2026-11-23T00:22:40Z",
    "createdAt": "2026-09-18T18:30:56Z",
    "language": "TypeScript",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/a8b5133355a2e88882379b33eb1372bfac2c62975491deaf4a701dbc010e7a7d/vinilana/jev-gateway",
+   "ogImage": "https://opengraph.githubassets.com/c6e5eeae9476e3f61a9d458562d09fb18b453acc2b671620ac913d3854d1e342/vinilana/jev-gateway",
    "topics": [],
    "description": "An easy way to use jev with your coding agent for tool calling reasoning",
    "homepage": null,
    "readmeExcerpt": "jev-gateway\nA local LLM gateway for coding agents. When your agent is about to decide which tool to call,\nthe gateway asks Jev, TypeSafe's fast decision model,\ninstead of leaving that choice to the expensive reasoning model. Everything else goes to your usual\nLLM untouched.\nIt works with Codex, Claude Code, OpenCode and Kilo out of the box, including on\nChatGPT and claude.ai subscriptions, with Gemini API clients, and with any client that speaks the\nOpenAI, Anthropic or Google Gemini APIs.\nIndependent project, not affiliated with or endorsed by TypeSafe. \"Jev\" is TypeSafe's model and\nthis gateway is a client of its public API.\nQuick start\nYou need Node.js 22.15 or newer, a key for Jev (from TypeSafe, OpenRouter, Vercel AI Gateway or\nOpenCode, see Where Jev runs), and Codex, Claude Code, OpenCode, Kilo and/or\nDevin already installed and logged in.\n1. Install\n2. Run your agent through the "
   },
   "superagents-lab/jev-search": {
-   "stars": 563,
+   "stars": 564,
    "forks": 69,
    "pushedAt": "2026-11-26T14:06:58Z",
    "createdAt": "2026-09-17T18:05:10Z",
@@ -2060,7 +2060,7 @@
   },
   "realZachi/pg-jev": {
    "stars": 1323,
-   "forks": 109,
+   "forks": 110,
    "pushedAt": "2026-10-06T13:55:50Z",
    "createdAt": "2026-09-17T20:04:00Z",
    "language": "Shell",
@@ -2075,7 +2075,7 @@
   "Query-farm/vgi-typesafe": {
    "stars": 5,
    "forks": 0,
-   "pushedAt": "2026-11-29T20:30:53Z",
+   "pushedAt": "2026-12-01T18:22:53Z",
    "createdAt": "2026-09-18T01:50:03Z",
    "language": "Jupyter Notebook",
    "license": "MIT",
@@ -2095,7 +2095,7 @@
    ],
    "description": "A VGI worker exposing TypeSafe System One questions (choice, noul, score) to DuckDB/SQL as LATERAL-joinable table functions",
    "homepage": "https://query.farm/vgi/",
-   "readmeExcerpt": "vgi-typesafe\nTypeSafe System One questions — choice,\nnoul and score — as DuckDB table functions you can LATERAL join against.\nA VGI worker, built by 🚜 Query.Farm\n= 0.51.0\"\nvgi-typesafe 0.4.1 speaks VGI protocol 3.4, so it needs Haybarn 2.0.1 or newer (Haybarn 2.0.0 loads a 3.3 vgi extension that cannot attach it).\nInstall and attach\nNothing to clone — uvx fetches and runs the worker, and DuckDB speaks to it over\nthe VGI extension.\nStart here\nAsk one question about one value. The answer comes back as columns, not prose:\nconfidence is how concentrated the model's probability distribution was. It is the\nthing that makes this usable in production: it tells you which rows you can act on\nwithout a human.\nClassify a whole table\nPut the function in a LATERAL join and the same question runs for every row. One\nrequest per row, issued concurrently, and repeated values are asked once:\nRoute the con"
+   "readmeExcerpt": "vgi-typesafe\nvgi-typesafe · a VGI worker by Query.Farm\nTypeSafe System One questions — choice,\nnoul and score — as DuckDB table functions you can LATERAL join against.\nQuick start\nDocumentation\n- Orchard: vgi-typesafe: every function and table, with examples you can run, and setup for each way to run the worker (release binary, signed Docker image, or your own server).\n- Catalog reference: the full list of functions and tables with their arguments and columns.\n- Executed notebooks: worked analyses using the published worker.\n- What is VGI?: the protocol that connects workers like this one to DuckDB.\nDevelopment\nLicense\nMIT, see LICENSE. Written by Query.Farm.\nCopyright 2026 Query Farm LLC - https://query.farm"
   },
   "EugeneBoondock/jevsql": {
    "stars": 5,
@@ -2150,7 +2150,7 @@
   "AkashPriyadarshii/jev-curate": {
    "stars": 116,
    "forks": 16,
-   "pushedAt": "2026-11-28T12:24:56Z",
+   "pushedAt": "2026-12-01T23:56:38Z",
    "createdAt": "2026-09-18T06:36:41Z",
    "language": "Rust",
    "license": "MIT",
@@ -2322,7 +2322,7 @@
   },
   "kyotofin/tax-doc-classifier": {
    "stars": 521,
-   "forks": 68,
+   "forks": 69,
    "pushedAt": "2026-09-29T16:53:59Z",
    "createdAt": "2026-09-18T14:40:45Z",
    "language": "TypeScript",
@@ -2725,7 +2725,7 @@
   "harshil1712/slidepilot": {
    "stars": 8,
    "forks": 0,
-   "pushedAt": "2026-11-01T10:27:35Z",
+   "pushedAt": "2026-12-01T10:54:16Z",
    "createdAt": "2026-09-18T09:35:35Z",
    "language": "TypeScript",
    "license": "MIT",
@@ -2831,7 +2831,7 @@
   "kevthetech143/super-jev": {
    "stars": 14,
    "forks": 2,
-   "pushedAt": "2026-11-23T15:46:12Z",
+   "pushedAt": "2026-12-01T18:10:04Z",
    "createdAt": "2026-09-17T03:56:36Z",
    "language": "Python",
    "license": "MIT",
@@ -2938,14 +2938,14 @@
    "readmeExcerpt": "TypeSafe Mario\nAn experimental controller that lets TypeSafe's Jev model directly choose NES\ncontroller inputs for the original Super Mario Bros.\nThe model does not receive screenshots. The harness translates emulator telemetry\nand RAM into compact, object-centric JSON containing Mario's motion, jump trajectory,\nupcoming enemies, terrain, measured response delay, recent-control results, and episode\nprogress. Jev chooses one of the legal controller actions, the emulator advances several\nframes, and the loop repeats. The raw local tile grid remains available in debug logs\nand the UI, but is not duplicated in the model input.\nArchitecture\nThe initial action set is intentionally small:\n- noop\n- right\n- rightjump\n- rightrun\n- rightrunjump\n- jump\n- left\nRequirements\n- Python 3.13 or newer\n- A TypeSafe API key in TYPESAFEAPIKEY\n- A legal local setup for Super Mario Bros.\nThis repository contain"
   },
   "RomanSlack/jev-drone": {
-   "stars": 306,
+   "stars": 307,
    "forks": 42,
    "pushedAt": "2026-09-24T21:10:40Z",
    "createdAt": "2026-09-16T20:54:38Z",
    "language": "Python",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/6772bb83d66db2d561ca470ded21da46f6df181701f44546f7c52de16511daec/RomanSlack/jev-drone",
+   "ogImage": "https://opengraph.githubassets.com/2c72287c668885ff5c68bf37e61615a0545817ba78780b8b95b4815197269192/RomanSlack/jev-drone",
    "topics": [
     "autonomous-agents",
     "drone",
@@ -2988,7 +2988,7 @@
   "AbdelStark/heist-one": {
    "stars": 9,
    "forks": 1,
-   "pushedAt": "2026-11-01T09:15:07Z",
+   "pushedAt": "2026-12-01T09:32:14Z",
    "createdAt": "2026-09-17T07:29:14Z",
    "language": "TypeScript",
    "license": "MIT",
@@ -3093,7 +3093,7 @@
    "language": "Python",
    "license": "Apache-2.0",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/563d32dba0cf0acd2daa7e1ae9fae3da4585cf4a8331f7dbac45a4c975af1c00/rokbenko/quackd",
+   "ogImage": "https://opengraph.githubassets.com/90d4ca6c498dfc333dfb2939b8056c82624cf4c44fc8cb65a53fce8ed01c261f/rokbenko/quackd",
    "topics": [
     "mcp",
     "microduck",
@@ -3167,14 +3167,14 @@
    "readmeExcerpt": "jev-plays-pokemon-red\nPokemon Red played by a model that only outputs probabilities. Code reads the Game Boy's\nmemory into a typed snapshot and hands the model a menu of the moves that are actually\nlegal; it returns a probability for each one. The bars are those probabilities.\nuv run jpp play --rom /path/to/your/red.gb --overlay\nThat is a real cartridge under PyBoy, not a mockup. The agent walks out of the bedroom,\ncrosses Pallet Town, takes Charmander from Oak, and wins the rival battle without anyone\ntouching a key.\nThe numbers, and what is still blank\nMeasured over the calls that were answered on a cartridge, through the Vercel AI Gateway\nshim rather than the direct API:\nCalibration is not published yet, on purpose. The endpoint's free tier serves about\nfive calls per window, so the longest labelled run so far is n=5 turns with a confidence\ninterval that covers everything, including t"
   },
   "jarrodwatts/jev-trader": {
-   "stars": 3163,
+   "stars": 3166,
    "forks": 600,
    "pushedAt": "2026-10-13T04:21:31Z",
    "createdAt": "2026-09-16T21:36:20Z",
    "language": "TypeScript",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/e27adc17586dc73c3dcef033d1be4941515030c2789532dd77128030b07245e5/jarrodwatts/jev-trader",
+   "ogImage": "https://opengraph.githubassets.com/bc90dadd50930532efd801869b6a15757b7b50b73fffd9bb5dfa905b0f7070ea/jarrodwatts/jev-trader",
    "topics": [],
    "description": "One AI trade decision every Monad block. Jev on Kuru MON-USDC.",
    "homepage": "https://jev-trader.vercel.app",
@@ -3183,7 +3183,7 @@
   "justinhe16/trade-jev": {
    "stars": 14,
    "forks": 4,
-   "pushedAt": "2026-11-30T06:04:20Z",
+   "pushedAt": "2026-12-01T21:42:56Z",
    "createdAt": "2026-09-17T14:28:41Z",
    "language": "Python",
    "license": "MIT",
@@ -3195,14 +3195,14 @@
    "readmeExcerpt": "trade-jev\nTests Jev (TypeSafe) as a BUY / SELL / HOLD trader on NQ L10 order-book data from Databento (15 trading days, Jun 8–26 2026). Findings: results/FINDINGS.md. Published Jev answers and results are in results/; where the market data goes and how it was pulled is in data/DATA.md.\nConcepts\n- Run: a backtest that calls Jev and stores its answers and trades in runs//. It's the only step that costs money.\n- Settings: harness parameters: cutoff, agreeing answers, min hold, stop, target, commission.\n- Replay: a run's stored answers re-scored under new settings. It needs no API calls.\n- View: one local web app that replays any mix of runs, days and settings live.\n- Live: the same harness on a live Databento feed: Jev signals, paper trades and a live page. It places no orders.\nFlow: run once → replay many times → view. Then live for forward testing on new days.\n0) Setup\nInstall dependencie"
   },
   "zadescoxp/Jev-Trades": {
-   "stars": 84,
-   "forks": 27,
+   "stars": 87,
+   "forks": 28,
    "pushedAt": "2026-09-25T19:06:21Z",
    "createdAt": "2026-09-17T18:59:50Z",
    "language": "Python",
    "license": "Apache-2.0",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/11a3987a64893051380f66431aae8565343b54969a3b37c588313dc2587cbea3/zadescoxp/Jev-Trades",
+   "ogImage": "https://opengraph.githubassets.com/03949143a7f8f684789c03367469f7dadd10f7f7c088277da766fcb4c229a60e/zadescoxp/Jev-Trades",
    "topics": [
     "automated-testing",
     "backtesting",
@@ -3302,7 +3302,7 @@
   },
   "anessbelbati/jev-rerank-bench": {
    "stars": 11,
-   "forks": 0,
+   "forks": 1,
    "pushedAt": "2026-09-25T20:55:03Z",
    "createdAt": "2026-09-16T20:43:41Z",
    "language": "Python",
@@ -3382,14 +3382,14 @@
    "readmeExcerpt": "Jev vs LLM: a phishing decision benchmark with a calibration audit\nBy Anisse Lebadi · X @Lbdev · LinkedIn · first published 17 September 2026\nCited by Sophos, beri.net, AWS Builders on dev.to and 80+ pages in 7 languages.\nPublic, reproducible comparison of Jev (TypeSafe AI's System One model, launched 15 September 2026) against a\nclassic LLM on one security decision: should an email agent click the link in this email?\nThe question this repo answers with numbers: is Jev accurate enough, are its probabilities calibrated, and how much\nfaster and cheaper is it than an LLM on the same 2 000 emails?\nResults (17 September 2026, 2 000 emails)\nJev (jev-1.13.0) Claude Haiku 4.5\n---------\nAccuracy 62.6% [60.5, 64.7] 81.3% [79.5, 82.9]\nRecall on phishing 43.2% 76.4%\nFalse positive rate 18.0% 13.8%\nAUROC 0.689 0.837\nECE (10 bins) 0.154 0.097\nLatency p50, from France 239 ms (network floor 163 ms) 687 "
   },
   "bitnovus/jev-spam-eval": {
-   "stars": 4,
+   "stars": 5,
    "forks": 2,
    "pushedAt": "2026-09-18T15:21:10Z",
    "createdAt": "2026-09-17T04:13:04Z",
    "language": "Jupyter Notebook",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/9806d3dc4e7ad7d5603ff9d22c366cd423df7c41334c9143f36dabb6d86a816e/bitnovus/jev-spam-eval",
+   "ogImage": "https://opengraph.githubassets.com/05b2c760b0eaa7fe6837e65cfbc499f2933ffb026e1fcb9caa3c92d85483d8ac/bitnovus/jev-spam-eval",
    "topics": [],
    "description": "Zero-shot spam filtering with TypeSafe Jev Noul questions, compared with TF-IDF baselines",
    "homepage": null,
@@ -3924,7 +3924,7 @@
   "Nasrallah-AL/jev-cli": {
    "stars": 23,
    "forks": 3,
-   "pushedAt": "2026-11-13T08:54:51Z",
+   "pushedAt": "2026-12-01T22:17:54Z",
    "createdAt": "2026-09-18T08:16:41Z",
    "language": "TypeScript",
    "license": "MIT",
@@ -4154,7 +4154,7 @@
   },
   "pithings/advocaat": {
    "stars": 107,
-   "forks": 3,
+   "forks": 5,
    "pushedAt": "2026-09-18T17:55:50Z",
    "createdAt": "2026-09-16T21:23:24Z",
    "language": "TypeScript",
@@ -4305,10 +4305,9 @@
    "language": "Elixir",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/74cca8b4515fbd2e7ca8ed6b8377f1a45371bce520d4f5cd315d5a4d54dfa94c/nshkrdotcom/typesafe_sdk",
+   "ogImage": "https://opengraph.githubassets.com/9c250dcda757bf226b6a53a0d14bd0569df85da3e1c60a49dc4399373ef24327/nshkrdotcom/typesafe_sdk",
    "topics": [
     "agents",
-    "ai",
     "ai-sdk",
     "artificial-intelligence",
     "elixir",
@@ -4316,7 +4315,8 @@
     "generative-ai",
     "llm",
     "machine-learning",
-    "nshkr-ai-sdk"
+    "nshkr-ai-sdk",
+    "otp"
    ],
    "description": "An idiomatic, type-safe Elixir port of the official TypeScript AI SDK (ai / ai-sdk) providing unified LLM integrations, streaming text and structured outputs, tool calling, and agentic workflows. Jev is their current flagship model and is the first System One model.",
    "homepage": null,
@@ -4353,7 +4353,7 @@
   "saibimajdi/typesafeai-dotnet-sdk": {
    "stars": 12,
    "forks": 2,
-   "pushedAt": "2026-11-30T06:43:47Z",
+   "pushedAt": "2026-12-01T06:25:25Z",
    "createdAt": "2026-09-16T19:18:00Z",
    "language": "C#",
    "license": "MIT",
@@ -5281,14 +5281,14 @@
    "readmeExcerpt": "A coding agent with the IDE wired in.\nomp.sh\nFork of Pi by @mariozechner\nThe most capable agent surface that ships. Continuously tuned by real-world use — complete out of the box, open all the way down.\n60+ providers · 31 built-in tools · 14 lsp ops · 28 dap ops · ~80k lines of Rust core.\n[!NOTE]\nPull requests are temporarily open to everyone as a trial. We previously\nrequired a vouch before accepting PRs; that requirement is lifted for now\nwhile we evaluate how open contributions go. Depending on the results, the\nvouch system may return.\nInstall\nmacOS · Linux\nAlpine / musl: the prebuilt musl binary links libstdc++/libgcc dynamically, which stock Alpine does not ship. Install them first: apk add libstdc++ libgcc.\nHomebrew\nBun (recommended)\nNix\nFlake consumers can use packages..omp, overlays.default, nixosModules.default, or homeManagerModules.default. A Home Manager configuration can ins"
   },
   "nicobailon/pi-mcp-adapter": {
-   "stars": 1669,
-   "forks": 397,
+   "stars": 1670,
+   "forks": 398,
    "pushedAt": "2026-11-21T08:16:20Z",
    "createdAt": "2026-01-19T23:23:58Z",
    "language": "TypeScript",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/b057614f86746ff86f307743cc69fcbfc77750a32664dd77bc678cbed8e76674/nicobailon/pi-mcp-adapter",
+   "ogImage": "https://opengraph.githubassets.com/db19aaf8393733adcfbed18af23db924a89a256da1e1c744c3fc598e8eb0c3e9/nicobailon/pi-mcp-adapter",
    "topics": [
     "ai",
     "claude",
@@ -5584,8 +5584,8 @@
   },
   "socai-io/jev-social": {
    "stars": 226,
-   "forks": 43,
-   "pushedAt": "2026-11-08T03:53:14Z",
+   "forks": 42,
+   "pushedAt": "2026-12-01T20:38:55Z",
    "createdAt": "2026-09-18T18:48:15Z",
    "language": "JavaScript",
    "license": "MIT",
@@ -5795,7 +5795,7 @@
   "pambrose/jev4k": {
    "stars": 12,
    "forks": 2,
-   "pushedAt": "2026-11-30T08:39:15Z",
+   "pushedAt": "2026-11-30T21:05:54Z",
    "createdAt": "2026-09-20T05:31:59Z",
    "language": "Kotlin",
    "license": "Apache-2.0",
@@ -5818,14 +5818,14 @@
    "readmeExcerpt": "jev4k\nA Kotlin Multiplatform DSL and client for TypeSafe's Jev model, for the JVM, Apple\nplatforms, Linux, Windows, and Node.js.\nJev is a System One model: it doesn't generate text. You give it a state (a message, a document, a record) and a\nset of typed questions, and it returns typed answers with calibrated probabilities that your code can branch on,\nsort by, and threshold. jev4k lets you declare those questions in Kotlin, send them in one request, and read the answers\nback as typed values, including enum-valued choices.\nContents\n- Documentation\n- Installation\n- Quick start\n- Questions and answers\n- Defining questions\n- State\n- Images\n- Reading results\n- Client and configuration\n- Embedding in an application\n- Errors\n- Testing code that uses jev4k\n- Writing good questions\n- Development\n- Thanks to TypeSafe\n- License\nDocumentation\n📖 The jev4k website is at . It has many more examples t"
   },
   "kerpopule/hermes-jev-skills": {
-   "stars": 1373,
+   "stars": 1374,
    "forks": 130,
    "pushedAt": "2026-11-29T16:52:59Z",
    "createdAt": "2026-09-18T20:01:29Z",
    "language": "Python",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/8722c4d76645b4eb5831d876058e007d77164e93b077341878348dce4bffb1a6/kerpopule/hermes-jev-skills",
+   "ogImage": "https://opengraph.githubassets.com/84e3063e8dc8f8b27a0786babac8c07d682d4c01a546ecb136fa65fa932fb2e4/kerpopule/hermes-jev-skills",
    "topics": [],
    "description": "Jev-powered model routing, memory, compaction, skill selection, computer and browser use for Hermes agents (also Claude Code and Codex)",
    "homepage": null,
@@ -5987,14 +5987,14 @@
    "readmeExcerpt": "Jev Decision Service\nEnglish 中文\nA lightweight Jev / System One compatible HTTP decision gateway.\nIt converts finite-candidate decision problems such as noul, choice and score into candidate token scoring tasks, directly reusing an already deployed SGLang or vLLM inference service.\nNo model training, no weight modifications, no inference engine modifications. The gateway itself loads no model, no PyTorch, no Transformers and no local tokenizer; it only communicates with the remote inference service over HTTP.\nWhy Use It\nFor tasks such as judgment, classification, routing and scoring, the answer itself comes from a finite set. There is no need to have the model generate a full JSON response, let alone produce a large amount of reasoning tokens for a simple decision.\nFor example:\nJev Decision Service lets the model score the candidate answers at the next-token position:\nIts main features:\nD"
   },
   "Rizzo-AI-Academy/rizzo-flow": {
-   "stars": 973,
+   "stars": 974,
    "forks": 67,
    "pushedAt": "2026-09-25T21:15:27Z",
    "createdAt": "2026-09-21T00:00:02Z",
    "language": "Python",
    "license": "Apache-2.0",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/2e1e8da2f00d0922c450359fd990ffc0986c70721f7225be87645a95d0afcc37/Rizzo-AI-Academy/rizzo-flow",
+   "ogImage": "https://opengraph.githubassets.com/2c65fb8fe1d37685c30a6e275a0cabcbd2d29b48dea3f337fbf683401f313a73/Rizzo-AI-Academy/rizzo-flow",
    "topics": [],
    "description": "The open, local take on Jev: typed decisions from an LLM, without generating a single token",
    "homepage": "https://rizzo-ai-academy.github.io/rizzo-flow/",
@@ -6171,14 +6171,14 @@
    "readmeExcerpt": "Your inbox, judged in milliseconds.\nTag, move, flag, and notify -- no LLM prompt engineering, no JSON parsing, no per-email API bill that adds up.\nhttps://github.com/user-attachments/assets/4604d2ff-6e59-4938-983e-305d355be5d2\nWhy\nClassifying email with a normal LLM means writing a prompt, hoping it returns valid\nJSON, and paying full chat-completion prices for what is really just \"does this apply:\nyes or no.\" Jev, TypeSafe's System One model, skips all of\nthat: you send it your inbox state and a set of yes/no questions, and it hands back\ncalibrated probabilities directly -- typically in well under a second, for a fraction of\na cent per email.\nWhat makes Jev different from calling an LLM\nChat LLMs are trained with RLHF to produce fluent, human-pleasing text -- great for\nconversation, but that same optimization is what makes them mode-drop, hedge, and\noverstate confidence when what you ac"
   },
   "FerryCorleone/crush-monitor": {
-   "stars": 339,
-   "forks": 29,
+   "stars": 340,
+   "forks": 30,
    "pushedAt": "2026-11-02T17:29:00Z",
    "createdAt": "2026-09-20T12:46:10Z",
    "language": "TypeScript",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/021b8db88a36a11ff09273667d3fed5f7be5ddaf01a595535f77f45578190331/FerryCorleone/crush-monitor",
+   "ogImage": "https://opengraph.githubassets.com/126c261661565e2eae8ebd9d93560e5831138db1d76febe266c7bfb69019386f/FerryCorleone/crush-monitor",
    "topics": [],
    "description": "Crush 好感监控器：用 Jev 分析微信聊天的情绪、意图和回复表现。本机部署，使用自己的 API Key。",
    "homepage": null,
@@ -6186,7 +6186,7 @@
   },
   "kevinbadi/jev-voice": {
    "stars": 140,
-   "forks": 24,
+   "forks": 25,
    "pushedAt": "2026-09-23T22:48:52Z",
    "createdAt": "2026-09-18T21:30:35Z",
    "language": "Python",
@@ -6227,42 +6227,42 @@
    "readmeExcerpt": "Jev Chat\nA chat-shaped command bar that calls real tools, without an LLM writing anything.\nEvery turn, a classifier picks: what was asked, which tool to call, which value goes in each\nargument, whether to confirm first, and what kind of reply to give. Code does the rest: it calls\nthe MCP servers and builds the reply from the tools' own data. Because no model ever writes the\ntext, the assistant cannot invent a fact: every value on screen was either typed by the user or\nreturned by a tool.\nAn inspector pane shows the whole decision for any reply: the request, every question, every\nprobability, and what the code did with the answers.\n- Jev Chat\n- What is Jev?\n- Run it\n- How it works\n- Adding a tool\n- Layout\n- Notes\n- FAQ\n- References and resources\n- Contributing\nWhat is Jev?\nJev is a classifier from TypeSafe. You hand it some state and a set of\nnamed questions; it answers each one by choosi"
   },
   "rmalde/minecraft-agent": {
-   "stars": 614,
+   "stars": 615,
    "forks": 66,
    "pushedAt": "2026-09-20T05:05:16Z",
    "createdAt": "2026-09-20T05:05:12Z",
    "language": "JavaScript",
    "license": null,
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/882af5111f8c7682f6ef2290f5a9c765fbe126def97cd9e57421407ba80ac360/rmalde/minecraft-agent",
+   "ogImage": "https://opengraph.githubassets.com/074384b863ac49ed66dd7154f35b18585be257eea12ab1a7904022660f073fba/rmalde/minecraft-agent",
    "topics": [],
    "description": "Astra planner and JEV controller for Minecraft, with native recording, tested routes, and run verification.",
    "homepage": null,
    "readmeExcerpt": "Astra and JEV Minecraft agent\nThis project uses GPT-6 Astra or GPT-5.6 Sol to plan and JEV to select player actions in Minecraft Java 1.16.5. It uses the official vanilla server and Mineflayer. A read-only Java sensor can report the exact dragon head position. It does not change game rules or entity state. Each selected action is sent to the game through the normal player protocol.\nLatest verified result\nThe latest run, nether-final-08, completed in 8 minutes 43.300 seconds. The previous video took 14 minutes 31.800 seconds. The new run was 40% shorter. The End combat stage took 152 seconds instead of 332 seconds. Dragon flight and landing times can vary between runs.\nThe agent started with an empty inventory in a fresh Survival/Peaceful world. Astra planned and JEV selected the actions. It used the Nether for travel, killed the dragon with six bed explosions on the first landing, and re"
   },
   "FBddcz/embodied-jev": {
-   "stars": 342,
-   "forks": 13,
+   "stars": 343,
+   "forks": 14,
    "pushedAt": "2026-09-22T11:18:00Z",
    "createdAt": "2026-09-20T03:38:31Z",
    "language": "Python",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/27a4884801467275178b89cd5a390538de33a9f26311857ac464403d3f5d2551/FBddcz/embodied-jev",
+   "ogImage": "https://opengraph.githubassets.com/6c0befe812051dd620871929132b879f7a2b71185edf00d8c8ff315a7764c333/FBddcz/embodied-jev",
    "topics": [],
    "description": "EmbodiedJev: MuJoCo robot decision workbench with MiniCPM5-2B, Jev and compatible model APIs",
    "homepage": null,
    "readmeExcerpt": "🤖 EmbodiedJev · 行知\n🌐 点击进入在线实验展示 →\n🎬 直接看真实录像 · 🆚 对比模型决策 · ⚡ 看速度 · 💰 看费用\n无需安装，打开就能看。 🤝 欢迎分享你的复现，展示 名字 · GitHub 账号 · 日期 · 任务 · 方法 · 结果！\n🎥 浏览实验 · 🧑‍🔬 社区作品 · 📖 投稿与复现指南\n把具身 AI 实验，搬到你的浏览器里。\n📦 开箱体验三大仿真任务 · 🧠 本地小模型 / 云端 API · 🎮 看得见的每一步决策\n无需机械臂，无需先训练模型。跟着步骤启动，在自己的电脑上体验「观察 → 决策 → 执行 → 反馈」。\n🚀 快速上手 · 🧠 接入模型 · 📊 实测结果 · 🤝 一起维护\n行而有据，知而能行。\n如果这个项目帮你迈出了具身 AI 的第一步，欢迎点一颗 ⭐ Star，让更多人一起玩、一起改！\n✨ 打开行知，你能做什么？\n- 📦 先玩起来，再接模型：内置规则基线，无需 API Key、GPU 或模型权重，即可运行三个任务。首次安装依赖需要联网。\n- 🦾 真实物理交互：MuJoCo + Franka Panda，夹爪接触、抓取、搬运和放置都有物理反馈。\n- 🧠 模型入口放在界面里：可接 TypeSafe Jev、Claude 原生 API、OpenAI 兼容 API，以及本地 MiniCPM5-2B。\n- 👀 决策过程看得见：查看阶段或短步选择、公开的动作说明、调用次数与延迟；有原生候选概率的接口还会显示概率。\n- 🧭 逐步规划也能试：模型逐轮选择 XYZ 方向、步长和夹爪动作，执行后重新观测；可用原始图像输入并加入中途扰动。\n- 📷 相机自由组合：仅外部、仅腕部、双相机或无相机；启用的视角按动作边界更新，腕部相机随手移动。\n- 🆚 同一任务，不同模型：可选 2–3 路独立实验，统一任务和种子，真实运行后按仿真时间对齐回放。\n- 🧩 按自己的想法扩展：多套具名模型接口、任务/场景预设、JSON 导入导出与独立输入测试，方便二次开发。\n- 🧪 执行前先预演：在仿真副本里检查候选动作"
   },
   "fstandhartinger/jevbench": {
-   "stars": 357,
+   "stars": 358,
    "forks": 32,
    "pushedAt": "2026-10-15T04:07:55Z",
    "createdAt": "2026-09-19T07:07:36Z",
    "language": "Python",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/bc9958feabf357af729f00c8709b29632a399a9468e8fcb12192d502414df8ec/fstandhartinger/jevbench",
+   "ogImage": "https://opengraph.githubassets.com/74726d09d4091d5dd0dbf6a0f89cf23d7ce2290d71942a99019c2be633c1c07d/fstandhartinger/jevbench",
    "topics": [
     "jev",
     "systemone",
@@ -6580,14 +6580,14 @@
    "readmeExcerpt": "Jev GUI Delegate\n面向 Codex 的 Windows / Chrome GUI 委派原型。主模型交付任务与验收条件，本地控制器执行确定性步骤，需要语义判断时调用 TypeSafe Jev，并在每一步核对实际结果。\n这是个人设计、借助 AI 实现并持续验收的工具项目。项目贡献包括任务契约、工具编排、低置信恢复、权限与状态检查、测试和反馈迭代；Jev 模型、TypeSafe SDK、Codex 和浏览器插件属于上游产品。\n当前版本 0.7.0：Windows 完整安装包 · 安装说明 · 改动记录 · 真实网站与回归验证。\n为什么做\n逐步操作网页会让主模型反复读取界面、选择控件和接收工具返回。这个项目把一段可明确验收的操作交给本地控制器，减少主模型在操作循环中的参与，同时保留状态检查、异常恢复和用户接管。\n已完成的设计\n- 公开网页目标模式：自动发现控件和候选；排名不确定时逐项判断可接受动作，保留全部候选以及原有概率、置信度和身份检查。\n- 真实页面适配：包含邻近作者信息、新标签接续、有限加载等待、正文与日期控件回传，以及重复导航和输出冲突恢复。\n- 两条执行路径：Chrome 复用宿主提供的官方浏览器会话；Windows 使用 UI Automation。没有复制个人浏览器配置或提取 Cookie。\n- 可检查的任务契约：目标、允许动作、范围、输入、步骤和成功条件显式定义。\n- 按需使用模型：确定性匹配由本地代码执行；语义选择调用 Jev。零模型调用按实际记录，不当作 Jev 推理成功。\n- 连续执行与恢复：保存进度，支持缺少输入的补充、局部选择修复、暂停、取消和用户接管；结果不明时不自动重放提交。\n- 结果核验：操作前核对身份和范围，操作后检查实际值或页面状态；使用量与失败原因分开记录。\n对照测试\n2026-09-23 的两轮合成任务记录，每轮都比较同样的 4 项任务、24 个动作。下表统计主模型 Astra 的输入和输出 token，包含缓存输入；Jev 的额外用量单列在测试说明。\n指标 第一轮 第二轮\n------:---:\nAstra 逐步执行 "
   },
   "nokia-applied-research/AnyJev": {
-   "stars": 1692,
+   "stars": 1695,
    "forks": 183,
    "pushedAt": "2026-10-21T20:30:58Z",
    "createdAt": "2026-09-21T05:55:40Z",
    "language": "Python",
    "license": "Apache-2.0",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/bab5fa593edd287031ec495cb3be349854d03cfd90f819a30694b6fa1a8b750a/nokia-applied-research/AnyJev",
+   "ogImage": "https://opengraph.githubassets.com/a0671dc09947539275fad089703ba4be71e5edf4fd53b8812fb1c076fef4524e/nokia-applied-research/AnyJev",
    "topics": [
     "calibration",
     "decision-model",
@@ -6603,9 +6603,9 @@
    "readmeExcerpt": "English · 简体中文 · ⚡ Serve it · 📊 Results · 🏆 Leaderboard · 🧭 Roadmap · 📖 Levels\nJiamu Zhang1 &nbsp;&nbsp;&nbsp; Tianze Yang1 &nbsp;&nbsp;&nbsp; Yucheng Shi2 &nbsp;&nbsp;&nbsp; Evan Chen1\nZixiang Nie1 &nbsp;&nbsp;&nbsp; Kelly Wan1 &nbsp;&nbsp;&nbsp; Liangjie Hong1 &nbsp;&nbsp;&nbsp; Ninghao Liu3 &nbsp;&nbsp;&nbsp; Liang Wu1\n1&nbsp;Nokia, Sunnyvale, CA, USA &nbsp;&nbsp;&nbsp;&nbsp; 2&nbsp;Tencent Hunyuan &nbsp;&nbsp;&nbsp;&nbsp; 3&nbsp;The Hong Kong Polytechnic University\nQwen3-8B on a real BANKING77 item. Every number is a model output.\n[!TIP]\n🆕 Tacit: AnyJev's self-distilled models, 1.7B to 9B, are on\nHugging Face. One\nforward pass per decision. With adaptive=True, a capped share of low-confidence decisions goes to\nthe model's own reasoning. They run on transformers, in-process vLLM or a stock vllm serve.\npip install \"anyjev[hf]\", then Tacit.frompretrained(\"morriszjm/Tacit-9B\").\nStar"
   },
   "ollaya-dev/ollaya": {
-   "stars": 1489,
+   "stars": 1496,
    "forks": 96,
-   "pushedAt": "2026-11-27T20:05:45Z",
+   "pushedAt": "2026-12-01T19:21:29Z",
    "createdAt": "2026-09-23T22:11:15Z",
    "language": "Rust",
    "license": "Apache-2.0",
@@ -6629,13 +6629,13 @@
   },
   "malevrigns/agent-jev": {
    "stars": 374,
-   "forks": 41,
+   "forks": 42,
    "pushedAt": "2026-10-30T02:18:03Z",
    "createdAt": "2026-09-21T16:24:42Z",
    "language": "Python",
    "license": "Apache-2.0",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/f64fc8b8d1f0c80ce3bafb925239e1a9a20848b8ad9be14db720a13e04d15bf3/malevrigns/agent-jev",
+   "ogImage": "https://opengraph.githubassets.com/eac06d6149e64f49503f993d55a350d9809f22bc59f627e1b165fb67ce70c6d5/malevrigns/agent-jev",
    "topics": [
     "ai",
     "ai-agents",
@@ -6648,14 +6648,14 @@
    "readmeExcerpt": "Weights: https://huggingface.co/aimeigaoshou/agent-jev\n&nbsp;·&nbsp; Website: https://malevrigns.github.io/agent-jev/\nThe job\n&nbsp;&nbsp;·&nbsp;&nbsp;\nPrimitives\n&nbsp;&nbsp;·&nbsp;&nbsp;\nForward pass\n&nbsp;&nbsp;·&nbsp;&nbsp;\nResults\n&nbsp;&nbsp;·&nbsp;&nbsp;\nLatency\n&nbsp;&nbsp;·&nbsp;&nbsp;\nRun it\n&nbsp;&nbsp;·&nbsp;&nbsp;\nHTTP\n&nbsp;&nbsp;·&nbsp;&nbsp;\nRepository\nAgentJev-0.6B does not write. You hand it a state and questions you have already phrased. One forward pass returns a probability for every option. The number of decoded tokens is zero.\nUse it as a framework-independent decision service wherever an agent loop needs a gate, a route, or a score. Integrate through the HTTP API or the Python client; the Claude Code hook is one optional example. Leave prose generation to a larger model.\n▶ Watch the 82-second demo · MP4, 1920×1080, 8.9 MB · Original ambient soundtrack, no voice-ov"
   },
   "Liuziyu77/Valen": {
-   "stars": 940,
+   "stars": 953,
    "forks": 88,
    "pushedAt": "2026-11-30T00:24:12Z",
    "createdAt": "2026-09-23T02:48:02Z",
    "language": "Python",
    "license": "Apache-2.0",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/ad2179d2d257e54705f64697edce3cebb8641369d63f5ecc82e20ae45ea5d1c6/Valen-Team/Valen",
+   "ogImage": "https://opengraph.githubassets.com/d8a401f9dbebbedd5697fe0a39e1c9faae9927b5a7cfc380ea0f441b74515a49/Valen-Team/Valen",
    "topics": [
     "decision-model",
     "jev",
@@ -6725,9 +6725,9 @@
    "readmeExcerpt": "Structured reads on DiffusionGemma\nA discrete diffusion model denoises a whole canvas per forward pass. If the\ncanvas is seeded with the answer's fixed text and only the answer slots are\nleft as noise, one denoise step gives a distribution over each slot. These\nextraargs fields (vllmxargs on the OpenAI server) expose that:\nfield type meaning\n--- --- ---\ndiffusionseedcanvas list[int], exactly canvaslength ids replaces the random initial canvas after prefill\ndiffusionpinned list[int] of canvas positions held at their seed value on every denoise step, so a read past one step keeps its template\ndiffusionmaxsteps int denoise steps before the canvas is emitted\ndiffusionreadonly bool emit the argmax canvas as soon as the cap is reached, end the request there, and return temperature-1 logprobs at every position\nstructuredserver.py turns a question schema into those fields. It serves\n/v1/chat/com"
   },
   "juspay/neurolink": {
-   "stars": 168,
+   "stars": 169,
    "forks": 138,
-   "pushedAt": "2026-11-30T15:22:18Z",
+   "pushedAt": "2026-12-01T13:17:57Z",
    "createdAt": "2025-05-31T15:05:42Z",
    "language": "TypeScript",
    "license": "MIT",
@@ -6750,28 +6750,28 @@
    "readmeExcerpt": "NeuroLink\nThe pipe layer for the AI nervous system.\nAI intelligence flows as streams — tokens, tool calls, memory, voice, documents.\nNeuroLink is the vascular layer that carries these streams from where they are\ngenerated (LLM providers: the neurons) to where they are needed (connectors: the organs).\n→ Docs · → Quick Start · → npm · → Blog\n🧠 What is NeuroLink?\nNeuroLink is the pipe layer of an AI nervous system. Providers — OpenAI, Anthropic, Google, AWS, Azure, Mistral, local runtimes like Ollama, and dozens more — are the neurons: each generates a different kind of intelligence, at a different cost and latency. NeuroLink is the vascular layer that carries that intelligence, as a stream, to the applications — the organs — that consume it, across three inference types: generate and stream produce text, decide produces a calibrated boolean/choice/score judgment instead. A curated model r"
   },
   "AgriciDaniel/jev-seo": {
-   "stars": 1065,
-   "forks": 150,
+   "stars": 1069,
+   "forks": 151,
    "pushedAt": "2026-09-22T00:45:41Z",
    "createdAt": "2026-09-22T00:33:54Z",
    "language": "Python",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/2d948501c061214a6ec49af880eaaac02ebcf77d29ba4b22a84a3e3fbcd3656b/AgriciDaniel/jev-seo",
+   "ogImage": "https://opengraph.githubassets.com/67a341febe81d55221b08a09cf71680bb5cccda7d63d9c17a690ce558f2bab1b/AgriciDaniel/jev-seo",
    "topics": [],
    "description": "Live SEO audit for any website from one homepage URL, judged by Jev. PDF, XLSX and Markdown reports.",
    "homepage": "skool.com/ai-marketing-hub-pro",
    "readmeExcerpt": "jev-seo is a live SEO audit for any website, from one homepage URL. It crawls the site, checks it against 52 rules tied to Google Search Central, measures Core Web Vitals, and asks Jev, TypeSafe's System One model, typed questions about every page. Code scores and ranks every fix, and you get a designed PDF, an Excel action tracker and a Markdown report, all built from the same data.\nIt runs as a Claude Code skill (/jev-seo https://example.com) or from the command line. The standard mode needs no SEO data subscription and costs about a cent in Jev per site. An optional --full mode adds rankings, keywords and backlinks from DataForSEO for about 0.30 USD.\nWhy it is useful\nWhat you get Why it matters\n--- ---\nA live crawl, not a template robots.txt, sitemaps, redirects, broken links, canonicals, structured data and JavaScript-only pages, checked on the real site in about a minute.\nMeaning, j"
   },
   "anishfn/shapeshift": {
-   "stars": 1084,
+   "stars": 1086,
    "forks": 110,
    "pushedAt": "2026-09-23T23:57:19Z",
    "createdAt": "2026-09-22T08:52:32Z",
    "language": "TypeScript",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/95039fae5cfb8cec00940989e7a0f4a3ecd964f4bee9302c41897070053da859/anishfn/shapeshift",
+   "ogImage": "https://opengraph.githubassets.com/3df2d3aa7a08f0590939647fb0b160b83f2270f5cc5d310a599bfbe8873218cc/anishfn/shapeshift",
    "topics": [],
    "description": "An input that becomes what you mean: one text box that morphs into the right UI as you type. Powered by TypeSafe Jev, works offline.",
    "homepage": "https://shapeshiftui.vercel.app",
@@ -6815,14 +6815,14 @@
    "readmeExcerpt": "jevals\nEvals and guardrails for agents, using Jev-style decision models instead of an LLM judge. All the evals for a trace go out as one request that costs a few thousandths of a cent and comes back in a few hundred milliseconds, so you can run them on every trace and inside the agent loop.\nWorks with Jev through the TypeSafe or Vercel APIs, with any decision model on OpenRouter (Jev, Cloudflare's Clef, Liquid's d1 and more), with Kev or Laya running locally on a Mac, with Eikos on your own GPU, or with a regular chat LLM if that's all you have (slower, costs more).\nThat's one HTTP request for all eight, and those are the numbers Jev returned for the trace in examples/quickstart.py. messages is the OpenAI chat format (user, assistant with toolcalls, tool). If you have Anthropic content blocks or LangChain message objects you can pass those directly.\nThe problem\nMost teams eval a small sa"
   },
   "dzhng/jevgrep": {
-   "stars": 3283,
+   "stars": 3284,
    "forks": 251,
    "pushedAt": "2026-11-12T18:29:23Z",
    "createdAt": "2026-09-26T04:06:56Z",
    "language": "TypeScript",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/9bda07b0d798434fa29487e3ef7735a6587bf65f9af2a8fa2532dad8e14c6633/dzhng/jevgrep",
+   "ogImage": "https://opengraph.githubassets.com/5dcfc281c61902951926b2161ab4645d939e100b4c76132bbcca9b6dc7f1867f/dzhng/jevgrep",
    "topics": [
     "ai-sdk",
     "claude-code",
@@ -6896,14 +6896,14 @@
    "readmeExcerpt": "English 日本語\njev-skill-router\nWhat happens when you add Jev to Claude Code as a skill router: the code, the log, and the week that ended with removing it.\njev-skill-router is a reference implementation for people building with TypeSafe's Jev, a model that writes no text and answers typed questions with probabilities. It is a Claude Code hook: on every prompt it asks Jev which installed skill fits and logs the answer. In shadow mode, the default, that is all it does; in inject mode it also gives Claude a one-line hint. Either way, Claude still sees every skill and makes the final pick. A bundled script checks that log against what Claude Code did next. It is Python 3.10+, standard library only, MIT licensed, version 0.2.0, and needs a paid TypeSafe API key.\nI ran it for a week and removed it from my own setup. Of 539 suggestions, 28 were followed by a call of the suggested skill. Inside an"
   },
   "qybaihe/mu": {
-   "stars": 626,
+   "stars": 627,
    "forks": 71,
    "pushedAt": "2026-11-30T14:29:57Z",
    "createdAt": "2026-09-22T11:56:05Z",
    "language": "TypeScript",
    "license": "MIT",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/84a2a4393de0e7ad170bd7e49e0ed127a185a0995a46108c3ba838dd1671b714/qybaihe/mu",
+   "ogImage": "https://opengraph.githubassets.com/c9b5e62ca19c4099b289187872b33b41ea36bb850c4b0f829a0b391f595f0ac4/qybaihe/mu",
    "topics": [
     "agent-harness",
     "ai-agent",
@@ -6946,14 +6946,14 @@
    "readmeExcerpt": "Building with TypeSafe Jev\nTyped decisions with calibrated confidence, for your coding agent.\nLinks to 150+ community projects, sorted by shape, with a code sketch for each.\nConnect on LinkedIn!\nEnglish ·\n简体中文 ·\n日本語 ·\n한국어 ·\nTiếng Việt ·\nPortuguês (BR) ·\nItaliano\n[!NOTE]\nThis is an unofficial, community skill. It is not made, reviewed, or endorsed by TypeSafe AI. TypeSafe publishes its own skill at typesafe-ai/skills. See How this differs from the official skill.\nCoding agents treat Jev like one more chat model. This skill teaches them to design for it: typed questions, calibrated confidence, and links to 150+ community projects, sorted by how they work, with a code sketch for each pattern. It installs in Claude Code, Codex, Antigravity CLI, Muse, and Muse Code.\nJev is a System One model. It does not write text. You send it content and a set of typed questions, and it answers each one wit"
   },
   "OmniJev/OneJev": {
-   "stars": 298,
+   "stars": 304,
    "forks": 31,
-   "pushedAt": "2026-11-30T15:36:53Z",
+   "pushedAt": "2026-12-01T22:44:59Z",
    "createdAt": "2026-09-27T14:27:14Z",
    "language": "Python",
    "license": "Apache-2.0",
    "archived": false,
-   "ogImage": "https://opengraph.githubassets.com/b9e243f3174425ddd331d0589fc8207d60e7459fd7dda771b6d07b96d217f099/OmniJev/OneJev",
+   "ogImage": "https://opengraph.githubassets.com/e0e9c605643389f874a8ca7591fcd3dcd5c7c2dc57f1b63e5230794fcd455089/OmniJev/OneJev",
    "topics": [
     "calibration",
     "computer-use",
@@ -6968,7 +6968,7 @@
    ],
    "description": "🚀🚀 A multimodal System One decision model that gives calibrated answers to typed questions about screens, photos, video and text in one forward pass.",
    "homepage": "https://omnijev.github.io/OneJev/",
-   "readmeExcerpt": "English · 简体中文 · 繁體中文 · 日本語 · 한국어 · ภาษาไทย · Türkçe\nOneJev is a multimodal System One decision model based on Qwen. It returns calibrated probabilities for\ntyped questions about screenshots, photos, videos and text in a single forward pass. Available in 0.8B, 4B, 9B and 27B.\n🔥 News\n- 🔥 2026-10-17 We released OneJev 1.6 on Hugging Face and ModelScope. Welcome to have a try.\n- 2026-10-13 We released OneJev 1.5. Welcome to have a try.\n- 2026-09-28 We released the online demo, 👉 Click me.\n- 2026-09-27 We released OneJev and the OneJev dataset.\nDecision Index (public part)\nOther benchmarks\nAccuracy (%). The OneJev test set is our own held-out set; the others are public.\nSpeed\nQuick start\nChoose one backend, then run the Python example below.\nOption A: Flide\nFor NVIDIA GPUs. Supports text, images and video. Flide is our inference engine for\ndecision models.\nOption B: llama.cpp\nFor GGUF mod"
+   "readmeExcerpt": "English · 简体中文 · 繁體中文 · 日本語 · 한국어 · ภาษาไทย · Türkçe\nOneJev is a multimodal System One decision model based on Qwen. It returns calibrated probabilities for\ntyped questions about screenshots, photos, videos and text in a single forward pass. Available in 0.8B, 4B, 9B and 27B.\n🔥 News\n- 🔥 2026-11-26 We released OneJev 1.7g-31B, built on Gemma 4 31B, with GGUF files for llama.cpp. Welcome to have a try.\n- 2026-10-17 We released OneJev 1.6 on Hugging Face and ModelScope. Welcome to have a try.\n- 2026-10-13 We released OneJev 1.5. Welcome to have a try.\n- 2026-09-28 We released the online demo, 👉 Click me.\n- 2026-09-27 We released OneJev and the OneJev dataset.\nDecision Index (public part)\nOther benchmarks\nAccuracy (%). The OneJev test set is our own held-out set; the others are public.\nSpeed\nQuick start\nChoose one backend, then run the Python example below.\nOption A: Flide\nFor NVIDIA GPUs"
   },
   "SamratDuttaOfficial/WaterSheep": {
    "stars": 14,
