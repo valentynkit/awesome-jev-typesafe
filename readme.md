@@ -291,6 +291,7 @@ None of these ship TypeSafe's weights. They reproduce the interface, the paralle
 - [djev](https://github.com/mmastrac/djev) - Serves `/v1/systemone` on DiffusionGemma by reading typed answers and text spans off a seeded, pinned canvas, with no generation.
 - [OneJev](https://github.com/OmniJev/OneJev) - Open multimodal System One model, 0.8B to 27B, for screenshots, photos, video and text.
 - [WaterSheep](https://github.com/SamratDuttaOfficial/WaterSheep) - Open-weight ModernBERT-base fine-tune that answers Noul, Choice, Score, and multi-label questions with a probability per option, serves `/v1/systemone` for the official Python SDK, and runs in the browser through ONNX; independent replica, not TypeSafe weights.
+- [decision-cascade](https://github.com/slavabars/decision-cascade) - Local engine: self-hosted Apache-2.0 server implementing the `/v1/systemone` shape for Noul, Choice and Score, with a cheap→strong cascade, temperature calibration and ECE/Brier tooling; Jev-inspired, not affiliated with TypeSafe.
 
 ## Code review and quality
 
